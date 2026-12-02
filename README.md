@@ -20,7 +20,7 @@ Full profile: **[carlosviegas.dev](https://carlosviegas.dev/)** · [em portuguê
 
 - **Since 2025 · AI model evaluation, remote.** LLM evaluation and benchmarking: structured reasoning, robustness
   testing, hallucination detection and edge cases.
-- **2023 to 2026 · Solutions architect, Cast Group.** Core banking processes in COBOL, serving millions of customers,
+- **2023 to 2026 · Senior COBOL mainframe developer and technical lead, Cast Group.** Core banking processes in COBOL, serving millions of customers,
   exposed to digital channels through REST APIs.
 - **2009 to 2023 · IT specialist and team manager, Banco do Brasil.** Technical lead of the correspondent-banking
   channel: deposits, withdrawals, bill payments, utility collections, Pix, cards, credit and account opening.
