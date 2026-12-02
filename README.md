@@ -1,97 +1,44 @@
-# 👋 Olá, eu sou Carlos Henrique Santos Rosa Viegas
+# Carlos Viegas
 
-## 🚀 Sobre mim
+Software engineer in Brasília, Brazil. Since 2004 I've built and modernized banking systems in COBOL and Java,
+including 14 years at Banco do Brasil. I'm also a co-founder of Tetelestai, which builds AI and automation for law
+firms and notary offices in Brasília.
 
-Profissional com 22 anos de experiência em desenvolvimento de sistemas, especializado em back-end e mainframe. Sou expert em **Java, COBOL e integração de APIs RESTful**, com conhecimento aprofundado em **microserviços, padrões de desenvolvimento e arquitetura de sistemas**.
+Full profile: **[carlosviegas.dev](https://carlosviegas.dev/)** · [em português](https://carlosviegas.dev/pt/)
 
-Minha atuação inclui **metodologias ágeis (Scrum, Kanban), pipelines de CI/CD e computação em nuvem (AWS Cloud)**, sempre focado em soluções escaláveis, de alta performance e alinhadas às demandas do mercado.
+## Work
 
-Também desenvolvo projetos web e mobile pela **TETELESTAI**, incluindo o site institucional, uma proposta de site para a FAO Clássicos e o aplicativo Tetelestai Recarga.
+- **[Tetelestai](https://tetelestai.tech/en/)**: AI and automation for law firms and notary offices in Brasília,
+  Brazil's Federal District. Also websites and landing pages. Co-founder and CTO.
+- **[Exato Teor](https://exatoteor.com.br/)**: WhatsApp conversations transcribed for notarial certification in
+  Brazil. A Tetelestai product.
+- **[À Mesa](https://amesa.app/)**: a daily family devotional, in the Reformed tradition.
+- **Apps for iOS**: [Tempo de Recarga](https://apps.apple.com/br/app/id6815378368) plans EV charging;
+  [De Rolê](https://apps.apple.com/br/app/id6820150552) is a team word game.
 
-## 💻 Projetos em destaque
+## Career
 
-### 🌐 TETELESTAI — Site institucional
+- **Since 2025 · AI model evaluation, remote.** LLM evaluation and benchmarking: structured reasoning, robustness
+  testing, hallucination detection and edge cases.
+- **2023 to 2026 · Solutions architect, Cast Group.** Core banking processes in COBOL, serving millions of customers,
+  exposed to digital channels through REST APIs.
+- **2009 to 2023 · IT specialist and team manager, Banco do Brasil.** Technical lead of the correspondent-banking
+  channel: deposits, withdrawals, bill payments, utility collections, Pix, cards, credit and account opening.
+- **2004 to 2009 · Mainframe systems analyst.** Projects for Banco do Brasil, Caixa Econômica Federal, HSBC and
+  Brasil Telecom.
 
-Site em português e inglês para apresentação dos serviços e projetos da TETELESTAI.
+## Stack
 
-- **Tecnologias:** React, Vite, JavaScript, HTML e CSS.
-- [Acessar o site](https://tetelestai.tech/) · [Ver o código](https://github.com/tetelestai-tech/tetelestai-tech.github.io)
+COBOL · Java 17 and 21 · Quarkus · Microservices · REST APIs · DB2 · CICS · JCL · Natural · Jenkins · GitLab CI/CD ·
+Docker · OpenShift · Python · SQL · LLM evaluation
 
-### 🚗 FAO Clássicos — Proposta de site
+## Education
 
-Demonstração de site para apresentação de veículos clássicos, com catálogo, filtros e ficha técnica. Desenvolvida como proposta para a FAO Clássicos.
+- CS50x: Introduction to Computer Science, Harvard University (2024)
+- MBA in People Management, UniDomBosco (2019)
+- Postgraduate specialization in Computer Networks, ESAB (2019)
+- Undergraduate degree in Information Technology Management, UnisulVirtual (2013)
 
-- **Tecnologias:** JavaScript, HTML e CSS.
-- [Acessar a demonstração](https://tetelestai.tech/sites/faoclassicos/) · [Ver o código](https://github.com/tetelestai-tech/tetelestai-tech.github.io/tree/main/src/fao-preview)
+## Contact
 
-### 🔋 Tetelestai Recarga — Aplicativo para iPhone e calculadora web
-
-Aplicativo que estima a duração da recarga e sugere o horário de início para atingir 100% de bateria no horário escolhido. Permite ajustar a referência de carga e salvar perfis de carro/carregador e histórico local.
-
-- **Tecnologias:** React Native, Expo e TypeScript.
-- [Experimentar a calculadora web](https://tetelestai.tech/recarga/) · [Suporte do aplicativo](https://tetelestai.tech/recarga/suporte/)
-
-## 💼 Experiência Profissional
-
-### 🔹 Arquiteto de Soluções | Desenvolvedor JAVA e COBOL Mainframe - Cast Group (2023 - Presente)
-
-- Liderança técnica no desenvolvimento, modernização e manutenção de soluções bancárias.
-- Migração de sistemas legados COBOL para arquiteturas modernas baseadas em Java e cloud-native.
-- Implementação de **microserviços e APIs RESTful** para transformação digital.
-- Otimização da jornada de contratação de parceiros do Banco do Brasil, reduzindo o tempo médio de 30 para 2 dias.
-
-### 🔹 Especialista TI | Gerente de Equipe | Desenvolvedor JAVA e COBOL Mainframe - Banco do Brasil (2009 - 2023)
-
-- Desenvolvimento de **APIs RESTful** para integração de soluções bancárias.
-- Implementação do **PIX** nos canais de atendimento de Correspondentes Bancários.
-- Modernização do atendimento à rede de gestores, aumentando a produtividade do canal de correspondentes bancários.
-
-### 🔹 Outras Experiências (2004 - 2009)
-
-- Atuação como **analista de sistema mainframe** em projetos para Banco do Brasil, Caixa Econômica Federal, HSBC e Brasil Telecom.
-
-## 🎓 Educação
-
-- **Especialização em Redes de Computadores** - ESAB (2019)
-- **MBA em Gestão de Pessoas** - UniDomBosco (2019)
-- **Gestão da Tecnologia da Informação** - UNISUL (2013)
-
-## 📜 Certificações
-
-- **Red Hat Enterprise Application Developer** - _Java EE_
-- **Red Hat Cloud-Native Developer** - _Quarkus_
-
-## 🛠 Habilidades Técnicas
-
-### Linguagens de Programação
-
-- **Java, COBOL, Natural, Python, JavaScript, HTML, CSS**
-
-### Ferramentas e Frameworks
-
-- **Quarkus, Spring Boot, Flask, CI/CD, Jenkins, Grafana, Prometheus, Git, JCL, SYNCSORT, KDz, Control-M**
-
-### Bancos de Dados
-
-- **DB2, PostgreSQL, SQLite3, MySQL, MongoDB**
-
-### Mainframe
-
-- **CICS, VSAM, GRI, TSO**
-
-### Princípios de Desenvolvimento
-
-- **POO, Padrões de Design, MVC, SOLID, Clean Code, TDD, DevOps, Microservices**
-
-### Metodologias Ágeis
-
-- **Scrum, Kanban**
-
-### Cloud
-
-- **AWS**
-
-## 📫 Contato
-
-📧 Email: [carloshsrosa@gmail.com](mailto:carloshsrosa@gmail.com)
-📍 LinkedIn: [linkedin.com/in/carloshsrosa](https://www.linkedin.com/in/carloshsrosa/)
+The fastest way to reach me is through [LinkedIn](https://www.linkedin.com/in/carloshsrosa/).
